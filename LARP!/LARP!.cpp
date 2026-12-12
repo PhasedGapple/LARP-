@@ -2,6 +2,8 @@
 #include <string>
 #include <thread>
 #include <chrono>
+#include <limits>
+#include <cstdlib>
 
 
 int main()
@@ -36,7 +38,7 @@ int main()
         std::cout << "Selected Category 1: Pretend to Hack Friends\n\nLARP! Trolls\n\n"
             "1. Hack a Friend's PSN Account\n"
             "2. Hack a Friend's Fortnite Account\n"
-            "3. Find Location and IP through username\n";
+            "3. Pretend to find Location and IP through username\n";
 
         if (!(std::cin >> larpoption))
         {
@@ -77,8 +79,227 @@ int main()
             std::this_thread::sleep_for(std::chrono::seconds(1));
 
             std::cout << "Access Granted, hack difficulty: 6/10 - bad user security\n";
-            std::cout << "You can now access the account through your phone.\nPress Enter to close MultiHack.";
+            std::cout << "You can now access the account through your dashboard.\nPress Enter to close MultiHack.";
 
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+            std::cin.get();
+        }
+        else if (larpoption == 2)
+        {
+            system("cls");
+
+            system("color a");
+            std::cout << "---------------\n"
+                "| MultiHack V3 |\n"
+                "---------------\n\n"
+                "Enter the username to hack: ";
+
+            std::string name;
+
+            std::cin >> name;
+
+            system("color 4");
+
+            std::cout << "\nGetting Access";
+
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".\n";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+
+            std::cout << "Access Granted, hack difficulty: 4/10 - Fortnite has a weak backend\n";
+            std::cout << "Made second login credentials, you can see them in your emails.\nPress Enter to close MultiHack.";
+
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+            std::cin.get();
+        }
+        else if (larpoption == 3)
+        {
+            system("cls");
+
+            system("color a");
+            std::cout << "---------------\n"
+                "| MultiHack V3 |\n"
+                "---------------\n\n"
+                "Enter the username to hack: ";
+
+            std::string name;
+
+            std::cin >> name;
+
+            system("color 4");
+
+            std::cout << "\nLooking for leaked osint databases";
+
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".\n";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+
+            std::cout << "Found info, leak quality: 8.5/10 - User has been breached many times\n";
+            std::cout << "Submitted the info to doxbin - the most famous dox library.\nLeaked Info: 22 Passwords, Full Name, Address, IP Address\n\nSuccessfully filed a police report under his information\n\nPress Enter to close MultiHack.";
+
+
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+            std::cin.get();
+        }
+    }
+
+
+
+
+
+    if (option == 2)
+    {
+        system("cls");
+        std::cout << "Selected Category 1: NULLSEC larp\n\nLARP! Trolls\n\n"
+            "1. Act like other nullsec larpers - green dir /s on C drive\n"
+            "2. Fake Arch Linux Neofetch\n"
+            "3. Fake DDoS";
+
+        if (!(std::cin >> larpoption))
+        {
+            std::cin.clear();
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+
+            std::cout << "Invalid input! Please attempt again.\n";
+            std::this_thread::sleep_for(std::chrono::seconds(2));
+            system("cls");
+            main();
+            return 1;
+        }
+
+        if (larpoption == 1)
+        {
+            system("cls");
+
+            system("color a");
+            system("cd C:/ && dir /s");
+
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+            std::cin.get();
+        }
+
+        if (larpoption == 2)
+        {
+            system("cls");
+
+            std::cout << "\n\033[36m"
+                << "                   -`                  "
+                << "\033[0m" << "nulls3c@archlinux\n"
+
+                << "\033[36m"
+                << "                  .o+`                 "
+                << "\033[0m" << "----------------\n"
+
+                << "\033[36m"
+                << "                 `ooo/                 "
+                << "\033[0m" << "OS: Arch Linux x86_64\n"
+
+                << "\033[36m"
+                << "                `+oooo:                "
+                << "\033[0m" << "Host: NULL\n"
+
+                << "\033[36m"
+                << "               `+oooooo:               "
+                << "\033[0m" << "Kernel: Linux 6.12.1\n"
+
+                << "\033[36m"
+                << "               -+oooooo+:              "
+                << "\033[0m" << "Uptime: 2 hours\n"
+
+                << "\033[36m"
+                << "             `/:-:++oooo+:             "
+                << "\033[0m" << "Packages: 1240 (pacman)\n"
+
+                << "\033[36m"
+                << "            `/++++/+++++++:            "
+                << "\033[0m" << "Shell: bash\n"
+
+                << "\033[36m"
+                << "           `/++++++++++++++:           "
+                << "\033[0m" << "Resolution: 1920x1080\n"
+
+                << "\033[36m"
+                << "          `/+++ooooooooooooo/`         "
+                << "\033[0m" << "DE: KDE Plasma\n"
+
+                << "\033[36m"
+                << "         ./ooosssso++osssssso+`        "
+                << "\033[0m" << "WM: KWin\n"
+
+                << "\033[36m"
+                << "        .oossssso-````/osssso+`        "
+                << "\033[0m" << "CPU: Ryzen 7 7800X3D\n"
+
+                << "\033[36m"
+                << "       -osssssso.      :ssssssso.      "
+                << "\033[0m" << "GPU: RTX 5090\n"
+
+                << "\033[36m"
+                << "      :osssssss/        osssso+++.     "
+                << "\033[0m" << "Memory: 23GiB / 64GiB\n"
+
+                << "\033[36m"
+                << "     /ossssssss/        +ssssooo/-      "
+                << "\033[0m" << "\n"
+
+                << "\033[36m"
+                << "   `/ossssso+/:-        -:/+osssso+-    "
+                << "\033[0m" << "\n"
+
+                << "\033[36m"
+                << "  `+sso+:-                 `.-/+oso:    "
+                << "\033[0m" << "\n"
+
+                << "\033[36m"
+                << " `++:.                           `-/+/  "
+                << "\033[0m" << "\n"
+
+                << "\033[36m"
+                << " .`                                 `/   "
+                << "\033[0m" << "\n";
+
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+            std::cin.get();
+        }
+        else if (larpoption == 3)
+        {
+            system("cls");
+
+            system("color a");
+            std::cout << "----------------\n"
+                "| NullDDoS V2.1 |\n"
+                "----------------\n\n"
+                "Enter the IP to DDoS: ";
+
+            std::string name;
+
+            std::cin >> name;
+
+            system("color 2");
+
+            std::cout << "\nRunning botnet";
+
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".\n";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+
+            std::cout << "Found info, leak quality: 8.5/10 - User has been breached many times\n";
+            std::cout << "DDoS is running. You may close this app, DDoS will finish in 5 minutes.\n\nPress Enter to close MultiHack.";
+
+
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
             std::cin.get();
         }
     }
