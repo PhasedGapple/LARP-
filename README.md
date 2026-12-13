@@ -1,5 +1,7 @@
 # LARP!
 Make your friends think you are a super nullsec opsec black hat tuff boi hacker.
+<img width="1133" height="622" alt="image" src="https://github.com/user-attachments/assets/d4f21e3b-2706-41f8-88c4-2daa96998a33" />
+
 ## Categorys
 - Pretend to Hack Friends
 - NULLSEC larp
