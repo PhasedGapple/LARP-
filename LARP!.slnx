@@ -3,5 +3,8 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
   <Project Path="LARP!/LARP!.vcxproj" Id="8c0995b2-6471-4cf5-a4fc-d1f9916604d0" />
 </Solution>
