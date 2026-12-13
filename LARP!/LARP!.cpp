@@ -4,6 +4,25 @@
 #include <chrono>
 #include <limits>
 #include <cstdlib>
+#include <random>
+
+
+// the only vibecoded function
+std::string generateCode() {
+    const std::string chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+    std::random_device rd;
+    std::mt19937 gen(rd());
+    std::uniform_int_distribution<> dist(0, chars.size() - 1);
+
+    std::string code;
+    for (int i = 0; i < 15; i++) {
+        if (i > 0 && i % 5 == 0)
+            code += '-';
+
+        code += chars[dist(gen)];
+    }
+    return code;
+}
 
 
 int main()
@@ -351,7 +370,7 @@ int main()
             std::this_thread::sleep_for(std::chrono::seconds(1));
 
             std::cout << "Successfully fullfilled payment. We received the giftcard.\n";
-            std::cout << "Generated Code: 7KQ9P-M2XRD-8VJ4N\n\nPress Enter to close SteamGen.";
+            std::cout << "Generated Code: " << generateCode() << "\n\nPress Enter to close SteamGen.";
 
 
             std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
