@@ -8,11 +8,11 @@
 
 int main()
 {
-    std::cout << "Welcome to LARP,\nthe app where you make your clueless friends think you are a hacker.\n-------------------------------------------------\n";
+    std::cout << "Welcome to LARP!,\nthe app where you make your clueless friends think you are a hacker.\n-------------------------------------------------\n";
     std::cout << "LARP! Categorys\n\n"
         "1. Pretend to Hack Friends\n"
         "2. NULLSEC larp\n"
-        "3. Fake Virus\n"
+        "3. Fake Tools\n"
         "4. Command Trolls on other computers\n\n\nSwitch to Category Number: ";
     
     system("color 0");
@@ -158,10 +158,10 @@ int main()
     if (option == 2)
     {
         system("cls");
-        std::cout << "Selected Category 1: NULLSEC larp\n\nLARP! Trolls\n\n"
+        std::cout << "Selected Category 2: NULLSEC larp\n\nLARP! Trolls\n\n"
             "1. Act like other nullsec larpers - green dir /s on C drive\n"
             "2. Fake Arch Linux Neofetch\n"
-            "3. Fake DDoS";
+            "3. Fake DDoS\n";
 
         if (!(std::cin >> larpoption))
         {
@@ -283,7 +283,7 @@ int main()
 
             std::cin >> name;
 
-            system("color 2");
+            system("color 1");
 
             std::cout << "\nRunning botnet";
 
@@ -296,7 +296,128 @@ int main()
             std::this_thread::sleep_for(std::chrono::seconds(1));
 
             std::cout << "Found info, leak quality: 8.5/10 - User has been breached many times\n";
-            std::cout << "DDoS is running. You may close this app, DDoS will finish in 5 minutes.\n\nPress Enter to close MultiHack.";
+            std::cout << "DDoS is running. You may close this app, DDoS will finish in 5 minutes.\n\nPress Enter to close NullDDoS.";
+
+
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+            std::cin.get();
+        }
+    }
+
+    if (option == 3)
+    {
+        system("cls");
+        std::cout << "Selected Category 3: Fake Tools\n\nLARP! Trolls\n\n"
+            "1. Fake Steam Giftcard generator\n"
+            "2. Fake TikTok Verify Tool\n"
+            "3. Fake SnapChat+ Generator\n";
+
+        if (!(std::cin >> larpoption))
+        {
+            std::cin.clear();
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+
+            std::cout << "Invalid input! Please attempt again.\n";
+            std::this_thread::sleep_for(std::chrono::seconds(2));
+            system("cls");
+            main();
+            return 1;
+        }
+
+        if (larpoption == 1)
+        {
+            system("cls");
+
+            system("color a");
+            std::cout << "----------------\n"
+                "| SteamGen V2.1 |\n"
+                "----------------\n\n"
+                "Enter the amount of USD the giftcard should have: ";
+
+            std::string name;
+
+            std::cin >> name;
+
+            system("color 1");
+
+            std::cout << "\nAccessing Payment Provider and fullfilling payment";
+
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".\n";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+
+            std::cout << "Successfully fullfilled payment. We received the giftcard.\n";
+            std::cout << "Generated Code: 7KQ9P-M2XRD-8VJ4N\n\nPress Enter to close SteamGen.";
+
+
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+            std::cin.get();
+        }
+        else if (larpoption == 2)
+        {
+            system("cls");
+
+            system("color a");
+            std::cout << "----------------\n"
+                "| T1KT0KVV V2.1 |\n"
+                "----------------\n\n"
+                "Enter the @handle to verify: ";
+
+            std::string name;
+
+            std::cin >> name;
+
+            system("color 1");
+
+            std::cout << "\nVerifying using CS2952 permission vulnerability";
+
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".\n";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+
+            std::cout << "\n";
+            std::cout << "Successfully verified user!\n\nPress Enter to close T1KT0KVV.";
+
+
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+            std::cin.get();
+        }
+        else if (larpoption == 3)
+        {
+            system("cls");
+
+            system("color a");
+            std::cout << "----------------\n"
+                "| SN4PG3N+ V1.1 |\n"
+                "----------------\n\n"
+                "Enter the username to verify: ";
+
+            std::string name;
+
+            std::cin >> name;
+
+            system("color 1");
+
+            std::cout << "\nVerifying using CS7232 permission vulnerability";
+
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".\n";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+
+            std::cout << "\n";
+            std::cout << "Successfully verified user!\n\nPress Enter to close T1KT0KVV.";
 
 
             std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
