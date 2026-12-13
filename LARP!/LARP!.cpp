@@ -424,4 +424,75 @@ int main()
             std::cin.get();
         }
     }
+
+    if (option == 4)
+    {
+        system("cls");
+        std::cout << "Selected Category 3: Command Trolls on other computers\n\nLARP! Trolls\n\n"
+            "1. Albanian Virus Popup - CMD      command\n"
+            "2. RickRoll             - CMD curl command\n"
+            "3. Spawn 100 Notepads   - CMD      command\n";
+
+        if (!(std::cin >> larpoption))
+        {
+            std::cin.clear();
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+
+            std::cout << "Invalid input! Please attempt again.\n";
+            std::this_thread::sleep_for(std::chrono::seconds(2));
+            system("cls");
+            main();
+            return 1;
+        }
+
+        if (larpoption == 1)
+        {
+            system("cls");
+
+            system("color a");
+            std::cout << "echo X=MsgBox(\"Hi, I am an albanian virus but because of poor technology in my country unfortunately I am not able to harm your computer. Please be so kind to delete one of your important files yourself and then forward me other users. Many thanks for your cooperation! Best regards, Albanian virus\",3+16,\"Virus Alert\") > \"%TEMP%\\albanian.vbs\" & wscript.exe \"%TEMP%\\albanian.vbs\"\n";
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+            std::cin.get();
+        }
+        else if (larpoption == 2)
+        {
+            system("cls");
+
+            system("color a");
+            std::cout << "curl ascii.live/can-you-hear-me\n";
+
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+            std::cin.get();
+        }
+        else if (larpoption == 3)
+        {
+            system("cls");
+
+            system("color a");
+            std::cout << "for /l %i in (1,1,100) do start notepad\n";
+
+            std::string name;
+
+            std::cin >> name;
+
+            system("color 1");
+
+            std::cout << "\nVerifying using CS7232 permission vulnerability";
+
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+            std::cout << ".\n";
+            std::this_thread::sleep_for(std::chrono::seconds(1));
+
+            std::cout << "\n";
+            std::cout << "Successfully verified user!\n\nPress Enter to close T1KT0KVV.";
+
+
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+            std::cin.get();
+        }
+    }
 }
